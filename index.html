@@ -1,0 +1,264 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>O que é Inteligência Artificial - IA Explicada</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <!-- Navegação -->
+    <nav class="navbar">
+        <div class="container">
+            <div class="navbar-content">
+                <div class="logo">
+                    <span class="logo-icon">⚡</span>
+                    <span class="logo-text">IA Inteligência</span>
+                </div>
+                <button class="menu-toggle" id="menuToggle" aria-label="Abrir menu">
+                    <span class="hamburger"></span>
+                </button>
+                <ul class="nav-menu" id="navMenu">
+                    <li><a href="#inicio" class="nav-link">Início</a></li>
+                    <li><a href="#conceitos" class="nav-link">Conceitos</a></li>
+                    <li><a href="#aplicacoes" class="nav-link">Aplicações</a></li>
+                    <li><a href="#beneficios" class="nav-link">Benefícios</a></li>
+                    <li><a href="#contato" class="nav-link">Contato</a></li>
+                </ul>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section class="hero" id="inicio">
+        <div class="container">
+            <div class="hero-content">
+                <h1 class="hero-title">Desbravando o Futuro da Inteligência Artificial</h1>
+                <p class="hero-subtitle">Entenda o que é IA, como funciona e seu impacto no mundo moderno</p>
+                <button class="btn btn-primary" onclick="document.getElementById('conceitos').scrollIntoView({behavior: 'smooth'})">
+                    Começar a Aprender
+                </button>
+            </div>
+            <div class="hero-visual">
+                <div class="neural-network">
+                    <div class="node" style="--delay: 0s;"></div>
+                    <div class="node" style="--delay: 0.2s;"></div>
+                    <div class="node" style="--delay: 0.4s;"></div>
+                    <div class="node" style="--delay: 0.6s;"></div>
+                    <div class="node" style="--delay: 0.8s;"></div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- O que é IA -->
+    <section class="o-que-e-ia" id="conceitos">
+        <div class="container">
+            <h2 class="section-title">O que é Inteligência Artificial?</h2>
+            <div class="cards-grid">
+                <div class="card fade-in" style="--delay: 0s;">
+                    <div class="card-icon">🧠</div>
+                    <h3>Definição</h3>
+                    <p>Inteligência Artificial é a capacidade de máquinas e sistemas computacionais executarem tarefas que normalmente requerem inteligência humana.</p>
+                </div>
+                <div class="card fade-in" style="--delay: 0.2s;">
+                    <div class="card-icon">🤖</div>
+                    <h3>Como Funciona</h3>
+                    <p>A IA aprende através de algoritmos e redes neurais, processando grandes volumes de dados para identificar padrões e tomar decisões.</p>
+                </div>
+                <div class="card fade-in" style="--delay: 0.4s;">
+                    <div class="card-icon">📊</div>
+                    <h3>Aprendizado</h3>
+                    <p>O aprendizado de máquina permite que sistemas melhorem seu desempenho com a experiência, sem ser explicitamente programados.</p>
+                </div>
+                <div class="card fade-in" style="--delay: 0.6s;">
+                    <div class="card-icon">⚙️</div>
+                    <h3>Processamento</h3>
+                    <p>Sistemas de IA processam informações em tempo real, analisando contextos complexos para gerar insights e previsões precisas.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Tipos de IA -->
+    <section class="tipos-ia">
+        <div class="container">
+            <h2 class="section-title">Tipos de Inteligência Artificial</h2>
+            <div class="tipos-grid">
+                <div class="tipo-card fade-in" style="--delay: 0s;">
+                    <div class="tipo-header" style="background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);">
+                        <span class="tipo-number">1</span>
+                    </div>
+                    <h3>IA Fraca (Narrow AI)</h3>
+                    <p>Especializada em uma única tarefa. Exemplos: chatbots, sistemas de recomendação, reconhecimento de imagem.</p>
+                </div>
+                <div class="tipo-card fade-in" style="--delay: 0.2s;">
+                    <div class="tipo-header" style="background: linear-gradient(135deg, #f093fb 0%, #f5576c 100%);">
+                        <span class="tipo-number">2</span>
+                    </div>
+                    <h3>IA Forte (General AI)</h3>
+                    <p>Teórica, ainda em pesquisa. Seria capaz de compreender e executar qualquer tarefa intelectual humana.</p>
+                </div>
+                <div class="tipo-card fade-in" style="--delay: 0.4s;">
+                    <div class="tipo-header" style="background: linear-gradient(135deg, #4facfe 0%, #00f2fe 100%);">
+                        <span class="tipo-number">3</span>
+                    </div>
+                    <h3>IA Super (ASI)</h3>
+                    <p>Conceito futurista. Uma IA que superaria a inteligência humana em todos os aspectos.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Aplicações Práticas -->
+    <section class="aplicacoes" id="aplicacoes">
+        <div class="container">
+            <h2 class="section-title">Aplicações no Mundo Real</h2>
+            <div class="aplicacoes-grid">
+                <div class="aplicacao-item fade-in" style="--delay: 0s;">
+                    <div class="aplicacao-icone">🏥</div>
+                    <h3>Medicina</h3>
+                    <p>Diagnóstico de doenças, análise de imagens médicas e personalização de tratamentos.</p>
+                </div>
+                <div class="aplicacao-item fade-in" style="--delay: 0.1s;">
+                    <div class="aplicacao-icone">🎓</div>
+                    <h3>Educação</h3>
+                    <p>Tutores inteligentes, personalização de aprendizado e análise de desempenho estudantil.</p>
+                </div>
+                <div class="aplicacao-item fade-in" style="--delay: 0.2s;">
+                    <div class="aplicacao-icone">💰</div>
+                    <h3>Finanças</h3>
+                    <p>Detecção de fraude, análise de investimentos e automação de processos financeiros.</p>
+                </div>
+                <div class="aplicacao-item fade-in" style="--delay: 0.3s;">
+                    <div class="aplicacao-icone">🚗</div>
+                    <h3>Transporte</h3>
+                    <p>Carros autônomos, otimização de rotas e previsão de demanda.</p>
+                </div>
+                <div class="aplicacao-item fade-in" style="--delay: 0.4s;">
+                    <div class="aplicacao-icone">🎨</div>
+                    <h3>Criatividade</h3>
+                    <p>Geração de imagens, textos, músicas e assistência criativa para artistas.</p>
+                </div>
+                <div class="aplicacao-item fade-in" style="--delay: 0.5s;">
+                    <div class="aplicacao-icone">🏭</div>
+                    <h3>Indústria</h3>
+                    <p>Manutenção preditiva, controle de qualidade e otimização de produção.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Benefícios e Desafios -->
+    <section class="beneficios-desafios" id="beneficios">
+        <div class="container">
+            <h2 class="section-title">Benefícios e Desafios</h2>
+            <div class="bd-grid">
+                <div class="bd-column">
+                    <h3>✅ Benefícios</h3>
+                    <ul class="bd-list">
+                        <li class="fade-in" style="--delay: 0s;">Automação de tarefas repetitivas</li>
+                        <li class="fade-in" style="--delay: 0.1s;">Análise de dados mais rápida e precisa</li>
+                        <li class="fade-in" style="--delay: 0.2s;">Melhoria na experiência do usuário</li>
+                        <li class="fade-in" style="--delay: 0.3s;">Redução de erros humanos</li>
+                        <li class="fade-in" style="--delay: 0.4s;">Inovação em novos produtos e serviços</li>
+                        <li class="fade-in" style="--delay: 0.5s;">Aumento da produtividade</li>
+                    </ul>
+                </div>
+                <div class="bd-column">
+                    <h3>⚠️ Desafios</h3>
+                    <ul class="bd-list">
+                        <li class="fade-in" style="--delay: 0s;">Questões éticas e de privacidade</li>
+                        <li class="fade-in" style="--delay: 0.1s;">Viés nos algoritmos</li>
+                        <li class="fade-in" style="--delay: 0.2s;">Desemprego tecnológico</li>
+                        <li class="fade-in" style="--delay: 0.3s;">Necessidade de regulamentação</li>
+                        <li class="fade-in" style="--delay: 0.4s;">Segurança e cibersegurança</li>
+                        <li class="fade-in" style="--delay: 0.5s;">Falta de transparência</li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Newsletter -->
+    <section class="newsletter">
+        <div class="container">
+            <h2>Fique Atualizado sobre IA</h2>
+            <p>Receba as últimas novidades e insights sobre inteligência artificial</p>
+            <form class="newsletter-form" id="newsletterForm">
+                <div class="form-group">
+                    <input 
+                        type="email" 
+                        placeholder="Seu melhor email" 
+                        id="emailInput"
+                        required
+                    >
+                    <button type="submit" class="btn btn-primary">Inscrever</button>
+                </div>
+                <div id="formMessage" class="form-message"></div>
+            </form>
+        </div>
+    </section>
+
+    <!-- Contato -->
+    <section class="contato" id="contato">
+        <div class="container">
+            <h2 class="section-title">Entre em Contato</h2>
+            <div class="contato-grid">
+                <div class="contato-card fade-in" style="--delay: 0s;">
+                    <div class="contato-icon">📧</div>
+                    <h3>Email</h3>
+                    <p>contato@iainteligencia.com.br</p>
+                </div>
+                <div class="contato-card fade-in" style="--delay: 0.2s;">
+                    <div class="contato-icon">📱</div>
+                    <h3>Telefone</h3>
+                    <p>+55 (11) 98765-4321</p>
+                </div>
+                <div class="contato-card fade-in" style="--delay: 0.4s;">
+                    <div class="contato-icon">📍</div>
+                    <h3>Endereço</h3>
+                    <p>São Paulo, SP - Brasil</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-section">
+                    <h4>Sobre</h4>
+                    <ul>
+                        <li><a href="#inicio">Home</a></li>
+                        <li><a href="#conceitos">Conceitos</a></li>
+                        <li><a href="#aplicacoes">Aplicações</a></li>
+                    </ul>
+                </div>
+                <div class="footer-section">
+                    <h4>Recursos</h4>
+                    <ul>
+                        <li><a href="#">Blog</a></li>
+                        <li><a href="#">Documentação</a></li>
+                        <li><a href="#">FAQ</a></li>
+                    </ul>
+                </div>
+                <div class="footer-section">
+                    <h4>Legal</h4>
+                    <ul>
+                        <li><a href="#">Privacidade</a></li>
+                        <li><a href="#">Termos</a></li>
+                        <li><a href="#">Cookies</a></li>
+                    </ul>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2024 IA Inteligência. Todos os direitos reservados.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
